@@ -1,0 +1,10 @@
+{
+  "params": "181.0M",
+  "base_model": "./cs781_phase1_output\\checkpoints\\LLaMA-style_RoPE_RMSNorm_SwiGLU_181M",
+  "new_tokens": "30M (10M Acts + 10M High Courts + 10M Tribunals)",
+  "loss": 1.7544126510620117,
+  "ppl": 5.780051837455702,
+  "bertscore": 0.818743109703064,
+  "rouge": 0.14453125,
+  "zip": "./cs781_phase1_output\\submissions\\submission_llama_multisource_30m.zip"
+}

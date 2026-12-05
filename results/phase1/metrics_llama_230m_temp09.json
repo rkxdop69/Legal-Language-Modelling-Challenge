@@ -1,0 +1,14 @@
+{
+  "model": "LLaMA-style_RoPE_RMSNorm_SwiGLU_181M_MultiSource_30M",
+  "total_training_tokens": "230M (200M initial + 30M multi-source)",
+  "temperature": 0.9,
+  "top_p": 0.9,
+  "repetition_penalty": 1.15,
+  "target_words": 128,
+  "generation_time_seconds": 1127.07,
+  "val_bertscore_f1": 0.8149476051330566,
+  "val_rouge_f1": 0.140546875,
+  "prediction_file": "./cs781_phase1_output\\submissions\\prediction_llama_230m_temp09.json",
+  "submission_zip": "./cs781_phase1_output\\submissions\\submission_llama_230m_temp09.zip",
+  "zip_size_bytes": 267537
+}

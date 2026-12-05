@@ -1,0 +1,67 @@
+[
+  {
+    "Experiment": "Exp 1: Baseline Top-4 Layers FT",
+    "CodaBench ID": 1013182,
+    "Dev Macro-F1": 0.2140,
+    "Dev Micro-F1": 0.3338,
+    "Test Macro-F1": 0.2118,
+    "Archive": "submission_exp1_baseline_top4_ft.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Exp 2: Compulsory LoRMA (r=16, alpha=32)",
+    "CodaBench ID": 1013220,
+    "Dev Macro-F1": 0.2628,
+    "Dev Micro-F1": 0.3769,
+    "Test Macro-F1": 0.2625,
+    "Archive": "submission_exp2_compulsory_lorma.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Exp 3: Comparative Additive LoRA (r=16, alpha=32)",
+    "CodaBench ID": 1013222,
+    "Dev Macro-F1": 0.2633,
+    "Dev Micro-F1": 0.3889,
+    "Test Macro-F1": 0.2614,
+    "Archive": "submission_exp3_comparative_lora.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Exp 4: Mandatory Knowledge Distillation",
+    "CodaBench ID": 1013233,
+    "Dev Macro-F1": 0.2308,
+    "Dev Micro-F1": 0.3448,
+    "Test Macro-F1": 0.2317,
+    "Archive": "submission_exp4_knowledge_distillation.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Exp 5: Hierarchical Chunk Attention Pooling",
+    "CodaBench ID": 1013239,
+    "Dev Macro-F1": 0.2643,
+    "Dev Micro-F1": 0.3849,
+    "Test Macro-F1": 0.2653,
+    "Archive": "submission_exp5_hierarchical_chunk_attention.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Exp 6: Rank-Stabilized LoRA (rsLoRA, r=32)",
+    "CodaBench ID": 1013247,
+    "Dev Macro-F1": 0.2714,
+    "Dev Micro-F1": 0.3908,
+    "Test Macro-F1": 0.2685,
+    "Archive": "submission_exp6_rslora.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Master Calibrated Full-Corpus Pipeline (C=4.0, Per-Class Thresholds)",
+    "CodaBench ID": "Latest Submission",
+    "Dev Macro-F1": 0.412892,
+    "Dev Micro-F1": 0.503429,
+    "Dev Macro-Precision": 0.427727,
+    "Dev Macro-Recall": 0.420006,
+    "Test Macro-F1": 0.4014,
+    "Archive": "submission_improved_lsi_master.zip",
+    "Status": "Active Leaderboard (Selected - Top Score: 0.4014)"
+  }
+]

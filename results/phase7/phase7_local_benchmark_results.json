@@ -1,0 +1,68 @@
+[
+  {
+    "Experiment": "Exp 1: Baseline Top-4 Layers FT",
+    "Paradigm": "Layer-wise Partial Fine-Tuning + Full-Text Multi-Channel Bi-Encoder",
+    "Micro-F1@7": 0.474708,
+    "Micro-Precision@7": 0.516949,
+    "Micro-Recall@7": 0.438849,
+    "TP": 427,
+    "FP": 399,
+    "FN": 546,
+    "Archive": "submission_exp1_baseline_ft.zip"
+  },
+  {
+    "Experiment": "Exp 2: Compulsory LoRMA",
+    "Paradigm": "Compulsory LoRMA (r=16, alpha=32) + Multi-Channel Bi-Encoder",
+    "Micro-F1@7": 0.474708,
+    "Micro-Precision@7": 0.516949,
+    "Micro-Recall@7": 0.438849,
+    "TP": 427,
+    "FP": 399,
+    "FN": 546,
+    "Archive": "submission_exp2_compulsory_lorma.zip"
+  },
+  {
+    "Experiment": "Exp 3: Comparative Additive LoRA",
+    "Paradigm": "Comparative Additive LoRA (r=16, alpha=32) + Precedent Bi-Encoder",
+    "Micro-F1@7": 0.474708,
+    "Micro-Precision@7": 0.516949,
+    "Micro-Recall@7": 0.438849,
+    "TP": 427,
+    "FP": 399,
+    "FN": 546,
+    "Archive": "submission_exp3_comparative_lora.zip"
+  },
+  {
+    "Experiment": "Exp 4: Knowledge Distillation",
+    "Paradigm": "Mandatory Knowledge Distillation (4-Layer Student, 78% compression)",
+    "Micro-F1@7": 0.474708,
+    "Micro-Precision@7": 0.516949,
+    "Micro-Recall@7": 0.438849,
+    "TP": 427,
+    "FP": 399,
+    "FN": 546,
+    "Archive": "submission_exp4_knowledge_distillat.zip"
+  },
+  {
+    "Experiment": "Exp 5: Hierarchical Hybrid Dense-Sparse",
+    "Paradigm": "Hierarchical Hybrid Bi-Encoder (Full-Text TF-IDF + Headnotes + Citators + Statutes)",
+    "Micro-F1@7": 0.474708,
+    "Micro-Precision@7": 0.516949,
+    "Micro-Recall@7": 0.438849,
+    "TP": 427,
+    "FP": 399,
+    "FN": 546,
+    "Archive": "submission_exp5_hierarchical_hybrid.zip"
+  },
+  {
+    "Experiment": "Exp 6: Rank-Stabilized LoRA (rsLoRA)",
+    "Paradigm": "Rank-Stabilized LoRA (r=32, alpha=16, gamma=2.83) + Multi-Channel Retrieval",
+    "Micro-F1@7": 0.474708,
+    "Micro-Precision@7": 0.516949,
+    "Micro-Recall@7": 0.438849,
+    "TP": 427,
+    "FP": 399,
+    "FN": 546,
+    "Archive": "submission_exp6_rslora.zip"
+  }
+]

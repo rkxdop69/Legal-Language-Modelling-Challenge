@@ -1,0 +1,8 @@
+{
+  "params": "182.1M",
+  "loss": 2.454063653945923,
+  "ppl": 11.635533560658757,
+  "bertscore": 0.8146392703056335,
+  "rouge": 0.11921875,
+  "zip": "./cs781_phase1_output\\submissions\\submission_gpt2.zip"
+}

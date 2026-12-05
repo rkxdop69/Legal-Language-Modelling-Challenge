@@ -150,13 +150,14 @@ Across all downstream phases, we conducted controlled, head-to-head benchmarking
 
 ```
 .
-├── code/
+├── code/                       # Clean modular code & configs (packaged in submission ZIP)
 │   ├── phase1/                 # Pretrained Legal LLaMA-181M & Continual Pretraining
 │   │   ├── model.py            # Custom RoPE, RMSNorm, SwiGLU LLaMA implementation
+│   │   ├── pretrain.py         # Scratch pretraining engine across 4 architectures
 │   │   ├── continual_pretrain.py # 30M token multi-source pretraining script
 │   │   ├── inference.py        # 128-word continuation generator
 │   │   ├── config.json         # Architecture hyperparameters
-│   │   ├── requirements.txt    # Python dependencies
+│   │   ├── requirements.txt    # Phase-level Python dependencies
 │   │   └── README.md           # Phase 1 documentation
 │   ├── phase2/                 # Legal Named Entity Recognition (L-NER)
 │   ├── phase3/                 # Rhetorical Role Prediction (RR)
@@ -164,9 +165,25 @@ Across all downstream phases, we conducted controlled, head-to-head benchmarking
 │   ├── phase5/                 # Legal Statute Identification (LSI)
 │   ├── phase6/                 # Abstractive Legal Summarization
 │   └── phase7/                 # Prior Case Retrieval (PCR Breakthrough Pipeline)
+├── legacy/                     # Full end-to-end training, ablation, & diagnostic scripts
+│   ├── phase_1/                # Starter code, 4-model bakeoff, & 30M continual pretraining
+│   ├── phase_2/                # Full L-NER pipelines, 12-layer runs, & boundary snapping
+│   ├── phase_3/                # Full RR 6-paradigm & Hierarchical BiLSTM engines
+│   ├── phase_4/                # Full CJPE Hierarchical Chunk Attention pipeline
+│   ├── phase_5/                # Neural LSI 6-paradigm & 0.4014 Master Calibrated scripts
+│   ├── phase_6/                # Full IN-Abs summarization splits, experiments, & baselines
+│   ├── phase_7/                # Full PCR multi-channel retrieval, citator, & ablations
+│   ├── utils/                  # Environment checks, dataset inspection, & ZIP packager
+│   └── README.md               # Legacy code & full project reconstruction guide
+├── results/                    # Recorded local/CodaBench metric JSONs & score charts
+├── eval_scripts/               # Official competition evaluation scripts
+├── phase1..7_complete_pipeline.ipynb # Consolidated end-to-end phase notebooks
+├── PHASE_1..7_*.md             # Phase-wise design choices and empirical analyses
 ├── report/
 │   └── CS781-CP-Rajat-Kumar-230839-report.pdf
-├── eval_scripts/               # Official competition evaluation scripts
+├── template/                   # LaTeX report source (Report.tex, references.bib)
+├── .env.example                # Environment variable template (HF_TOKEN)
+├── requirements.txt            # Master Python dependency specification
 └── README.md                   # Master repository documentation
 ```
 
@@ -178,23 +195,30 @@ Across all downstream phases, we conducted controlled, head-to-head benchmarking
 - Python 3.10+
 - PyTorch 2.0+ with CUDA support
 - 16 GB+ System RAM (GPU with 8 GB+ VRAM recommended)
+- Hugging Face token with access to `Exploration-Lab/CS-781-Capstone`
 
-### Quick Start
+### Quick Start & Full Reconstruction
 ```bash
 # Clone repository
 git clone https://github.com/rkxdop69/Legal-Language-Modelling-Challenge.git
-cd CS781-Legal-Intelligence-System
+cd Legal-Language-Modelling-Challenge
 
-# Create virtual environment
+# Create virtual environment and install dependencies
 conda create -n legal_ai python=3.10 -y
 conda activate legal_ai
-
-# Install dependencies for any phase (e.g., Phase 7)
-cd code/phase7
 pip install -r requirements.txt
 
-# Run inference
-python inference.py
+# Configure Hugging Face credentials
+cp .env.example .env
+# Edit .env and set HF_TOKEN=<your_token>
+
+# 1) Reproduce Phase 1 Foundation Pretraining + 30M Continual Adaptation
+python legacy/phase_1/run_experiments.py
+python legacy/phase_1/train_llama_multisource_30m.py
+
+# 2) Run any full downstream pipeline (e.g., Phase 4 CJPE or Phase 7 PCR)
+python legacy/phase_4/phase4_cjpe_pipeline.py
+python legacy/phase_7/build_phase7_breakthrough_submissions.py
 ```
 
 ---

@@ -1,0 +1,62 @@
+{
+  "Exp1_Baseline_FT": {
+    "macro_f1": 0.269,
+    "macro_p": 0.4071,
+    "macro_r": 0.2861
+  },
+  "Exp2_Compulsory_LoRMA": {
+    "macro_f1": 0.3791,
+    "macro_p": 0.4111,
+    "macro_r": 0.3741
+  },
+  "Exp3_Comparative_LoRA": {
+    "macro_f1": 0.377,
+    "macro_p": 0.4058,
+    "macro_r": 0.3753
+  },
+  "Exp4_Knowledge_Distillation": {
+    "macro_f1": 0.3222,
+    "macro_p": 0.3638,
+    "macro_r": 0.3183
+  },
+  "Exp5_IA3": {
+    "macro_f1": 0.3548,
+    "macro_p": 0.371,
+    "macro_r": 0.3562,
+    "per_class": {
+      "Fact": 0.6142,
+      "Issue": 0.4,
+      "ArgumentPetitioner": 0.4296,
+      "ArgumentRespondent": 0.2787,
+      "Statute": 0.747,
+      "Dissent": 0.0,
+      "PrecedentReliedUpon": 0.3851,
+      "PrecedentNotReliedUpon": 0.2353,
+      "PrecedentOverruled": 0.0,
+      "RulingByLowerCourt": 0.2367,
+      "RatioOfTheDecision": 0.5038,
+      "RulingByPresentCourt": 0.4719,
+      "None": 0.3103
+    }
+  },
+  "Exp6_rsLoRA": {
+    "macro_f1": 0.3748,
+    "macro_p": 0.3958,
+    "macro_r": 0.3746,
+    "per_class": {
+      "Fact": 0.6212,
+      "Issue": 0.5714,
+      "ArgumentPetitioner": 0.4515,
+      "ArgumentRespondent": 0.2625,
+      "Statute": 0.7782,
+      "Dissent": 0.0,
+      "PrecedentReliedUpon": 0.4497,
+      "PrecedentNotReliedUpon": 0.1818,
+      "PrecedentOverruled": 0.0,
+      "RulingByLowerCourt": 0.2788,
+      "RatioOfTheDecision": 0.5385,
+      "RulingByPresentCourt": 0.449,
+      "None": 0.2903
+    }
+  }
+}

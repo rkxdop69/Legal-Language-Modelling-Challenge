@@ -1,0 +1,68 @@
+[
+  {
+    "Experiment": "Exp 1: Baseline Top-4 Layers FT",
+    "CodaBench ID": 1001598,
+    "Dev Macro-F1": 0.5602585773676276,
+    "Test Macro-F1": 0.5415,
+    "Precision": 0.5407,
+    "Recall": 0.6011,
+    "Threshold": 0.41,
+    "Archive": "submission_exp1_baseline_ft.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Exp 2: Compulsory LoRMA (r=16, alpha=32)",
+    "CodaBench ID": 1001632,
+    "Dev Macro-F1": 0.574558019113373,
+    "Test Macro-F1": 0.5672,
+    "Precision": 0.5664,
+    "Recall": 0.5932,
+    "Threshold": 0.43,
+    "Archive": "submission_exp2_compulsory_lorma.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Exp 3: Comparative Additive LoRA (r=16, alpha=32)",
+    "CodaBench ID": 1001652,
+    "Dev Macro-F1": 0.5682896637095111,
+    "Test Macro-F1": 0.5626,
+    "Precision": 0.5733,
+    "Recall": 0.5131,
+    "Threshold": 0.47,
+    "Archive": "submission_exp3_additive_lora.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Exp 4: Mandatory Knowledge Distillation",
+    "CodaBench ID": 1001657,
+    "Dev Macro-F1": 0.3339522546419098,
+    "Test Macro-F1": 0.3344,
+    "Precision": 0.5023,
+    "Recall": 1.0,
+    "Threshold": 0.35,
+    "Archive": "submission_exp4_knowledge_distillation.zip",
+    "Status": "Verified"
+  },
+  {
+    "Experiment": "Exp 5: Hierarchical Chunk Attention",
+    "CodaBench ID": 1001666,
+    "Dev Macro-F1": 0.6409307441239278,
+    "Test Macro-F1": 0.6136,
+    "Precision": 0.7279,
+    "Recall": 0.4213,
+    "Threshold": 0.49,
+    "Archive": "submission_exp5_hierarchical_chunk_attention.zip",
+    "Status": "Active Leaderboard (Selected)"
+  },
+  {
+    "Experiment": "Exp 6: rsLoRA (r=32, alpha=16)",
+    "CodaBench ID": 1001691,
+    "Dev Macro-F1": 0.5791855203619909,
+    "Test Macro-F1": 0.5727,
+    "Precision": 0.5783,
+    "Recall": 0.5525,
+    "Threshold": 0.49,
+    "Archive": "submission_exp6_rslora.zip",
+    "Status": "Verified"
+  }
+]

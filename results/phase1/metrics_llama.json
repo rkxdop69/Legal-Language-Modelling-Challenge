@@ -1,0 +1,8 @@
+{
+  "params": "181.0M",
+  "loss": 2.37561297416687,
+  "ppl": 10.757605299618344,
+  "bertscore": 0.8203639984130859,
+  "rouge": 0.1275,
+  "zip": "./cs781_phase1_output\\submissions\\submission_llama.zip"
+}

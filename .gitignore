@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
+.env
 *.env
 venv/
 .venv/
@@ -40,5 +41,4 @@ cache/
 # Output zip archives (except code structure)
 *.zip
 cs781_phase*_output/
-legacy/
 miscellaneous/
